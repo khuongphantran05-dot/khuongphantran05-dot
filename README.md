@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./pcb-hero-routing.svg" alt="Duy Khuong PCB Routing Banner" width="100%" />
+  <img src="./pcb-hero-routing.svg?v=2" alt="Duy Khuong PCB Routing Banner" width="100%" />
 </p>
 <p align="center">
-  <img src="./pcb-tech-routing.svg" alt="Duy Khuong Hardware Stack" width="100%" />
+  <img src="./pcb-tech-routing.svg?v=2" alt="Duy Khuong Hardware Stack" width="100%" />
 </p>
 
 <p align="center">
@@ -16,5 +16,5 @@
 </p>
 
 <p align="center">
-  <img src="./pcb-hardware-focus.svg" alt="Hardware Engineering Capabilities" width="100%" />
+  <img src="./pcb-hardware-focus.svg?v=2" alt="Hardware Engineering Capabilities" width="100%" />
 </p>
