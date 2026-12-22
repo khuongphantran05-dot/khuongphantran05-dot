@@ -64,10 +64,10 @@
   </text>
 
   <text x="520" y="146" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13" font-weight="bold">
-    PCB DESIGNER • EMBEDDED HARDWARE ENGINEER
+    PCB DESIGNER • HARDWARE SYSTEMS ENGINEER
   </text>
-  <text x="520" y="168" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11.5">
-    4–6 Layer Industrial PCB • Isolation • Altium • SolidWorks • FPGA
+  <text x="520" y="168" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10.2">
+    4–6 Layer Industrial PCB • Power &amp; Isolation • Altium • SolidWorks
   </text>
   <text x="520" y="188" text-anchor="middle" fill="#4ade80" font-family="Consolas, monospace" font-size="10.5">
     [DRC: 0 ERRORS]  [UNROUTED: 0/0]  [FINISH: ENIG GOLD]
