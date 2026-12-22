@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  <defs>
+    <filter id="g2">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="220" rx="12" fill="#06120c" stroke="#166534" stroke-width="1.5"/>
+
+  <!-- Bus Spine -->
+  <path d="M 38 35 L 38 188" stroke="#14532d" stroke-width="3"/>
+  <path d="M 38 35 L 38 188" stroke="#eab308" stroke-width="2" stroke-dasharray="28 140" filter="url(#g2)">
+    <animate attributeName="stroke-dashoffset" from="168" to="0" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- 3 Horizontal Schematic Branches -->
+  <g font-family="Consolas, monospace">
+    <!-- Branch 1 -->
+    <path d="M 38 55 L 70 55 L 85 45 L 860 45" fill="none" stroke="#134e4a" stroke-width="1.5"/>
+    <circle cx="38" cy="55" r="4.5" fill="#fbbf24"/>
+    <text x="95" y="38" fill="#fbbf24" font-size="12" font-weight="bold">BLK01 :: PCB_CAD_STACK</text>
+    <text x="95" y="64" fill="#e2e8f0" font-size="12.5">Altium Designer 24 • KiCad • SolidWorks 3D Enclosure • MATLAB/Simulink</text>
+
+    <!-- Branch 2 -->
+    <path d="M 38 115 L 70 115 L 85 105 L 860 105" fill="none" stroke="#134e4a" stroke-width="1.5"/>
+    <circle cx="38" cy="115" r="4.5" fill="#38bdf8"/>
+    <text x="95" y="98" fill="#38bdf8" font-size="12" font-weight="bold">BLK02 :: SILICON_AND_FIRMWARE</text>
+    <text x="95" y="124" fill="#e2e8f0" font-size="12.5">STM32H5/F4/F1 • ESP32-S3 • Verilog FPGA (BPSK) • FreeRTOS / C / Python</text>
+
+    <!-- Branch 3 -->
+    <path d="M 38 175 L 70 175 L 85 165 L 860 165" fill="none" stroke="#134e4a" stroke-width="1.5"/>
+    <circle cx="38" cy="175" r="4.5" fill="#22c55e"/>
+    <text x="95" y="158" fill="#4ade80" font-size="12" font-weight="bold">BLK03 :: FEATURED_HARDWARE_BOARDS</text>
+    <text x="95" y="184" fill="#e2e8f0" font-size="12.5">AGRI-CORE (6L) • Smart-Public-Restroom (4L+4G) • Healing-Box • PetFeeder</text>
+  </g>
+</svg>
