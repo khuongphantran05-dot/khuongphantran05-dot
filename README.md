@@ -1,5 +1,9 @@
-## Hi there 👋
-
+<p align="center">
+  <img src="./pcb-hero-routing.svg" alt="Duy Khuong PCB Routing Banner" width="100%" />
+</p>
+<p align="center">
+  <img src="./pcb-tech-routing.svg" alt="Duy Khuong PCB Stack" width="100%" />
+</p>
 <!--
 **khuongphantran05-dot/khuongphantran05-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
